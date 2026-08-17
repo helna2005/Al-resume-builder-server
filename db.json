@@ -1,0 +1,138 @@
+{
+  "resume": [
+    {
+      "fullName": "helna thomas",
+      "location": "kodussery",
+      "job": "React Developer",
+      "email": "helnathomas6318@gmail.com",
+      "Phone": "7655432178",
+      "linkdin": "http://",
+      "gitHub": "htt",
+      "degree": "bca",
+      "collage": "nimit",
+      "year": "2026",
+      "skills": [
+        "React",
+        "JavaScript",
+        "JSX",
+        "React Hooks",
+        "Redux",
+        "Component Lifecycle",
+        "API Integration",
+        "State Management",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "React developer with strong knowledge of component-based architecture, React hooks, and state management. Experienced in building fast, dynamic, and responsive web applications.",
+      "id": "w6gRnxUzYN4"
+    },
+    {
+      "fullName": "navin biju",
+      "location": "mambra",
+      "job": "Machine Learning Engineer",
+      "email": "navinbiju@gmail.com",
+      "Phone": "987654323",
+      "linkdin": "http:l//linkedin//",
+      "gitHub": "guthublink:",
+      "degree": "bca",
+      "collage": "nayipunnaya college / calicut",
+      "year": "2026",
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "Scikit-learn",
+        "Deep Learning",
+        "Data Preprocessing",
+        "Model Deployment",
+        "Natural Language Processing",
+        "Computer Vision",
+        "MLOps"
+      ],
+      "summary": "Machine learning engineer experienced in developing, training, and deploying machine learning models. Skilled in data preprocessing, model evaluation, and AI-driven solution development.",
+      "id": "liR0JJKlxIg"
+    },
+    {
+      "fullName": "leeba",
+      "location": "koduserry",
+      "job": "DevOps Engineer",
+      "email": "leeba@gmail.com",
+      "Phone": "2929292929292",
+      "linkdin": "linkedin",
+      "gitHub": "github",
+      "degree": "bcom",
+      "collage": "nayipunnaya college / calicut",
+      "year": "2026",
+      "skills": [
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "AWS",
+        "Linux",
+        "Jenkins",
+        "Terraform",
+        "Git",
+        "Monitoring",
+        "Infrastructure as Code"
+      ],
+      "summary": "DevOps engineer experienced in automating deployment pipelines, managing cloud infrastructure, and improving software delivery processes through CI/CD practices.",
+      "id": "hm_a5roibJo"
+    },
+    {
+      "fullName": "sincy biju",
+      "location": "mala",
+      "job": "Cybersecurity Analyst",
+      "email": "sincy@gmail.com",
+      "Phone": "7865432178",
+      "linkdin": "htttbhbhc",
+      "gitHub": "dcdhjdf",
+      "degree": "gff",
+      "collage": "dsd",
+      "year": "sddd",
+      "skills": [
+        "Network Security",
+        "Vulnerability Assessment",
+        "Penetration Testing",
+        "Security Monitoring",
+        "Incident Response",
+        "Risk Assessment",
+        "Firewalls",
+        "Encryption",
+        "Security Compliance",
+        "Threat Analysis"
+      ],
+      "summary": "Cybersecurity analyst focused on protecting systems and networks from cyber threats. Skilled in security monitoring, vulnerability assessment, and incident response.",
+      "id": "AanWGZwaGJ0"
+    }
+  ],
+  "downloads": [
+    {
+      "timestamp": "8/14/2026,11:19:01 AM",
+      "resumeImg": "https://res.cloudinary.com/wuyfvscs/image/upload/v1786686536/tvk4gwp71aqdog8v8vmm.png",
+      "resumeId": "hm_a5roibJo",
+      "jobRole": "DevOps Engineer",
+      "id": "qUUpW9qlJAw"
+    },
+    {
+      "timestamp": "8/14/2026,11:20:32 AM",
+      "resumeImg": "https://res.cloudinary.com/wuyfvscs/image/upload/v1786686628/jg97ypcl1ekpjeg55vej.png",
+      "resumeId": "hm_a5roibJo",
+      "jobRole": "DevOps Engineer",
+      "id": "crqXvmiZMSI"
+    },
+    {
+      "timestamp": "8/14/2026,11:49:19 AM",
+      "resumeImg": "https://res.cloudinary.com/wuyfvscs/image/upload/v1786688354/vtn4ccfn7pldcl1vlk61.png",
+      "resumeId": "w6gRnxUzYN4",
+      "jobRole": "React Developer",
+      "id": "0VBXEO5gw0g"
+    },
+    {
+      "timestamp": "8/14/2026,11:57:11 AM",
+      "resumeImg": "https://res.cloudinary.com/wuyfvscs/image/upload/v1786688825/ypexyuceic97lgpgzjyy.png",
+      "resumeId": "AanWGZwaGJ0",
+      "jobRole": "Cybersecurity Analyst",
+      "id": "lAeGbJlWavg"
+    }
+  ]
+}
